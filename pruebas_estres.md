@@ -1,4 +1,4 @@
-## Pruebas de estrés
+## Escenario y Pruebas de Estrés API REST y Batch
 
 ### 1.  ¿Cuál es su entorno de prueba?
 
