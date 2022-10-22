@@ -1,6 +1,11 @@
 ## Escenario y Pruebas de Estrés API REST y Batch
 
 ### 1.  ¿Cuál es su entorno de prueba?
+La aplicación se esta ejecutando en un Marquina virtual con las siguientes características:
+Sistema Operativo: Ubuntu 18.04.6
+Ram: 4 GB
+Almacenamiento: 10 GB
+CPU: 1 vCPU
 
 ### 2.  ¿Cuáles son los criterios de aceptación?
 
