@@ -1,5 +1,5 @@
 * [Home](home)
 
 #### Análisis de capacidad
-* [Pruebas de Estrés](pruebas_estres)
+* [Escenario y Pruebas de Estrés API REST y Batch](pruebas_estres)
 * [Arquitectura, conclusiones y consideraciones]()
