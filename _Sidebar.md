@@ -1,4 +1,4 @@
 * [Home](home)
 
 #### Análisis de capacidad
-* [Pruebas de Estrés]()
+* [Pruebas de Estrés](pruebas_estres)
