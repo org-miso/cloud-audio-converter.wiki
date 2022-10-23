@@ -1,7 +1,7 @@
 * [Home](home)
 
 #### Artefactos
-* [Maquina Virtual](Maquina_Virtual)
+* [Entorno y Pruebas](Maquina_Virtual)
 
 #### Arquitectura
 * [Arquitectura, conclusiones y consideraciones](Arquitectura)
