@@ -1,5 +1,8 @@
 * [Home](home)
 
+#### Artefactos
+* [Maquina Virtual](Maquina_Virtual)
+
 #### Arquitectura
 * [Arquitectura, conclusiones y consideraciones](Arquitectura)
 
