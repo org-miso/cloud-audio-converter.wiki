@@ -17,7 +17,7 @@ La aplicación se esta ejecutando en un Marquina virtual con las siguientes cara
 
 ### Escenario 1
 * #### Restricciones del escenario
-- tiempo de respuesta promedio 1.500 ms
+- Tiempo de respuesta promedio 1.500 ms
 - 1% o menos de errores
 
 ### Escenario 2
