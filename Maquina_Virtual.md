@@ -11,6 +11,7 @@ Video de instrucciones https://drive.google.com/file/d/156bCa1D2IVF3_APAazjtZB9F
 
 Maquina virtual https://drive.google.com/file/d/15t3Mz-vf4DVb7hbbdRyHO2m89U6RJDNQ/view?usp=sharing
 - Importar appliance/recurso virutal y seleccionar el archivo.ova
+- Clave de la maquina virtual 0123456789
 
 1. Abrir el visual studio
 2. Iniciar el API
