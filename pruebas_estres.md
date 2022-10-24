@@ -32,5 +32,7 @@ A continuación la configuración del escenario
 - El login de autenticación, debido a que el token expiraba muy rápido
 
 * #### Resultados
+Se obtuvo el resultado esperado, teniendo en cuenta las limitaciones de espacio de almacenamiento y memoria, se enviaron 1000 muestras de las cuales se crearon 865 registros con un error del 20.5%.
+
 <img src="https://lh3.googleusercontent.com/d/1ebcMuBx4nsLyiP21FuPhkGZmnh0y-9OI">
 <img src="https://lh3.googleusercontent.com/d/1qebOEjettwoNlCSiVlobGYkJEsiu8ZpD">
