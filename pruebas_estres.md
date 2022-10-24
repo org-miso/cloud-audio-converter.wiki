@@ -17,6 +17,8 @@ La aplicación se esta ejecutando en un Marquina virtual con las siguientes cara
 
 ### Escenario 1
 * #### Restricciones del escenario
+- tiempo de respuesta promedio 1.500 ms
+- 1% o menos de errores
 
 ### Escenario 2
 En este escenario se pone a prueba el servicio para convertir archivos, enviando solicitudes a través de 30 hilos con un periodo de subida de 50 segundos, con un tiempo de respuesta de solicitud de máximo 5000 ms. Se espera el mensaje de éxito para que la prueba sea exitosa.
