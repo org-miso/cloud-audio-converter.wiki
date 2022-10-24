@@ -24,5 +24,6 @@ Maquina virtual https://drive.google.com/file/d/15t3Mz-vf4DVb7hbbdRyHO2m89U6RJDN
 4. Iniciar celery en una nueva terminal con el siguiente comando:
 - celery -A broker.tareas worker -l info
 5. REDIS ya se encuentra corriendo en la maquina, así que no hay necesidad de iniciarlo.
-6. Probar proyecto usando postman
+
+6. La maquina virtual ya cuenta con un Postman que contiene todos los servicios de la aplicación, se debe utilizar el servicio login con los datos existentes para obtener el token y luego actualizarlo en las variables de entorno para ejecutar los otros servicios.
 
