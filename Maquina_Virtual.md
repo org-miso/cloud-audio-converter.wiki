@@ -3,7 +3,7 @@
 ### Prerequisitos
 
 - Tener instalado la última versión de virtual box https://www.virtualbox.org/wiki/Downloads#VirtualBox7.0.2platformpackages
-- Si quiere poder tener la resolución del computador necesita instalar el VBox Extension Tool e instalarlo https://www.virtualbox.org/wiki/Downloads#VirtualBox7.0.2OracleVMVirtualBoxExtensionPack
+- (Opcional) Si quiere poder tener la resolución del computador necesita instalar el VBox Extension Tool e instalarlo https://www.virtualbox.org/wiki/Downloads#VirtualBox7.0.2OracleVMVirtualBoxExtensionPack
 
 ### Instrucciones de Ejecución
 
@@ -13,15 +13,16 @@ Maquina virtual https://drive.google.com/file/d/15t3Mz-vf4DVb7hbbdRyHO2m89U6RJDN
 - Importar appliance/recurso virutal y seleccionar el archivo.ova
 - Clave de la maquina virtual 0123456789
 
-1. Abrir el visual studio
-2. Iniciar el API
+#### Comandos para iniciar la aplicación
+1. Abrir el visual studio code
+2. Para iniciar el API, abrir una terminal dentro de Visual Studio Code y ejecutar los comandos:
 - export FLASK_APP=api/app.py
 - flask run
-3. Iniciar el componente convertes
+3. Iniciar el componente converter en una nueva terminal con los siguientes comandos:
 - export FLASK_APP=converter/app.py
 - flask run --port=5001
-4. Iniciar celery
-- REDIS ya se encuentra corriendo
+4. Iniciar celery en una nueva terminal con el siguiente comando:
 - celery -A broker.tareas worker -l info
-5. Probar proyecto postman
+5. REDIS ya se encuentra corriendo en la maquina, así que no hay necesidad de iniciarlo.
+6. Probar proyecto usando postman
 
