@@ -20,9 +20,17 @@ La aplicación se esta ejecutando en un Marquina virtual con las siguientes cara
 
 ### Escenario 2
 En este escenario se pone a prueba el servicio para convertir archivos, enviando solicitudes a través de 30 hilos con un periodo de subida de 50 segundos, con un tiempo de respuesta de solicitud de máximo 5000 ms. Se espera el mensaje de éxito para que la prueba sea exitosa.
+A continuación la configuración del escenario
+<img src="https://lh3.googleusercontent.com/d/15Pmh-U2Oycf7di8C1GtGU8T7_FEvgP_K"> 
+<img src="https://lh3.googleusercontent.com/d/15kV9ZZ8CK4hLYLOhB4OJHW6K5F8z3S9R"> 
+<img src="https://lh3.googleusercontent.com/d/18D7UA2NHFgijZHJ-KKI9fMh7lbNV_p7q"> 
+<img src="https://lh3.googleusercontent.com/d/1bJmLSrjDkryK2dXRtLyrcIwMFxo3A6VB">  <img src="https://lh3.googleusercontent.com/d/1ftF_XdNsn8RbE4M_DQLeTClm8xsw7kSF"> <img src="https://lh3.googleusercontent.com/d/1n_uumpLPONrEBjS59NOzknw7Nn2wgPok">   <img src="https://lh3.googleusercontent.com/d/1y_eQOYje3OFSdVdbMQ8Pk3EzPAxwDINY">
+<img src="https://lh3.googleusercontent.com/d/1sEBpCEPMo5sSMpsw8rTlczarqrVIkCqL">
 
 * #### Restricciones del escenario
 - El archivo enviado es de 5.7 MB
 - El login de autenticación, debido a que el token expiraba muy rápido
 
 * #### Resultados
+<img src="https://lh3.googleusercontent.com/d/1ebcMuBx4nsLyiP21FuPhkGZmnh0y-9OI">
+<img src="https://lh3.googleusercontent.com/d/1qebOEjettwoNlCSiVlobGYkJEsiu8ZpD">
