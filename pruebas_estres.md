@@ -17,7 +17,10 @@ La aplicación se esta ejecutando en un Marquina virtual con las siguientes cara
 
 ### Escenario 1
 A continuación la configuración del escenario
-<img src="https://drive.google.com/file/d/16LTuYkIMWjge5ywaYM5Uyk7s__bzfJBm"> <img src="https://drive.google.com/file/d/18DLkJX06HCiwhCbr-BY0gL6jLZHsom_L"> <img src="https://drive.google.com/file/d/1byN2I7Lp2Y9sv0DEYz6TTYLl58-rY8bk"> <img src="https://drive.google.com/file/d/1s8LwUqDCSDHLK9TpK8x5Z8VNT0ZCuES2">
+<img src="https://lh3.googleusercontent.com/d/16LTuYkIMWjge5ywaYM5Uyk7s__bzfJBm"> 
+<img src="https://lh3.googleusercontent.com/d/18DLkJX06HCiwhCbr-BY0gL6jLZHsom_L"> 
+<img src="https://lh3.googleusercontent.com/d/1byN2I7Lp2Y9sv0DEYz6TTYLl58-rY8bk"> 
+<img src="https://lh3.googleusercontent.com/d/1s8LwUqDCSDHLK9TpK8x5Z8VNT0ZCuES2">
 
 
 * #### Restricciones del escenario
@@ -25,7 +28,9 @@ A continuación la configuración del escenario
 - 1% o menos de errores
 
 #### Resultados
-<img src="https://drive.google.com/file/d/1UdN17bC3narCxRh0rpQ_ydyO0g6NiLLW"> <img src="https://drive.google.com/file/d/1ugr8FpatOhmX5EvO5upUYHe6KjHITcw6"> <img src="https://drive.google.com/file/d/1xCgxNb8JGwZQ2iJIBWQ3IYzCv19nOrI2">
+<img src="https://lh3.googleusercontent.com/d/1UdN17bC3narCxRh0rpQ_ydyO0g6NiLLW"> 
+<img src="https://lh3.googleusercontent.com/d/1ugr8FpatOhmX5EvO5upUYHe6KjHITcw6"> 
+<img src="https://lh3.googleusercontent.com/d/1xCgxNb8JGwZQ2iJIBWQ3IYzCv19nOrI2">
 
 ### Escenario 2
 En este escenario se pone a prueba el servicio para convertir archivos, enviando solicitudes a través de 30 hilos con un periodo de subida de 50 segundos, con un tiempo de respuesta de solicitud de máximo 5000 ms. Se espera el mensaje de éxito para que la prueba sea exitosa.
