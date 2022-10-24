@@ -16,6 +16,10 @@ La aplicación se esta ejecutando en un Marquina virtual con las siguientes cara
 ### 4.  ¿Cuáles son los parámetros de configuración?
 
 ### Escenario 1
+A continuación la configuración del escenario
+<img src="https://drive.google.com/file/d/16LTuYkIMWjge5ywaYM5Uyk7s__bzfJBm"> <img src="https://drive.google.com/file/d/18DLkJX06HCiwhCbr-BY0gL6jLZHsom_L"> <img src="https://drive.google.com/file/d/1byN2I7Lp2Y9sv0DEYz6TTYLl58-rY8bk"> <img src="https://drive.google.com/file/d/1s8LwUqDCSDHLK9TpK8x5Z8VNT0ZCuES2">
+
+
 * #### Restricciones del escenario
 - Tiempo de respuesta promedio 1.500 ms
 - 1% o menos de errores
