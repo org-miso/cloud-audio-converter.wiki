@@ -20,7 +20,9 @@ La aplicación se esta ejecutando en un Marquina virtual con las siguientes cara
 
 ### Escenario 2
 En este escenario se pone a prueba el servicio para convertir archivos, enviando solicitudes a través de 30 hilos con un periodo de subida de 50 segundos, con un tiempo de respuesta de solicitud de máximo 5000 ms. Se espera el mensaje de éxito para que la prueba sea exitosa.
+
 A continuación la configuración del escenario
+
 <img src="https://lh3.googleusercontent.com/d/15Pmh-U2Oycf7di8C1GtGU8T7_FEvgP_K"> 
 <img src="https://lh3.googleusercontent.com/d/15kV9ZZ8CK4hLYLOhB4OJHW6K5F8z3S9R"> 
 <img src="https://lh3.googleusercontent.com/d/18D7UA2NHFgijZHJ-KKI9fMh7lbNV_p7q"> 
