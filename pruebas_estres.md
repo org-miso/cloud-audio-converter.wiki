@@ -24,6 +24,9 @@ A continuación la configuración del escenario
 - Tiempo de respuesta promedio 1.500 ms
 - 1% o menos de errores
 
+#### Resultados
+<img src="https://drive.google.com/file/d/1UdN17bC3narCxRh0rpQ_ydyO0g6NiLLW"> <img src="https://drive.google.com/file/d/1ugr8FpatOhmX5EvO5upUYHe6KjHITcw6"> <img src="https://drive.google.com/file/d/1xCgxNb8JGwZQ2iJIBWQ3IYzCv19nOrI2">
+
 ### Escenario 2
 En este escenario se pone a prueba el servicio para convertir archivos, enviando solicitudes a través de 30 hilos con un periodo de subida de 50 segundos, con un tiempo de respuesta de solicitud de máximo 5000 ms. Se espera el mensaje de éxito para que la prueba sea exitosa.
 
