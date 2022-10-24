@@ -8,12 +8,30 @@ La aplicación se esta ejecutando en un Marquina virtual con las siguientes cara
 * CPU: 1 vCPU
 
 ### 2.  ¿Cuáles son los criterios de aceptación?
+- #### Objetivos
+> - Validar el tiempo de respuesta del servicio en condiciones extremas
 
+- #### Limitaciones de tiempo
+> - El token de autorización tiene un tiempo de expiración de apenas 15 min
 
+- #### Criterios
+> - Tiempo de respuesta máximo de 1.500 ms
+> - Cantidad de hilos concurrentes de usuarios
+> - Memoria 4GB para un conjunto de componentes sin concurrencia soportar entre 500 y 1000 muestras
 
 ### 3.  ¿Cuáles son los escenarios de prueba?
 
+- Consultar tareas: Obtener las tareas registradas en el sistema
+- Crear tarea: Enviar un archivo de 5.7 Mb a convertir y tener una respuesta de que la solicitud fue recibida
+
+
 ### 4.  ¿Cuáles son los parámetros de configuración?
+
+- Hilos concurrentes de 10 a 30 hilos
+- Tiempo en que se espera la respuesta 1500ms para el primer escenario a 5000ms para el segundo escenario
+- Tiempo de crecimiento: 50 segundos para ir creciendo
+- Máximo número de elementos en el cache: 2000
+- Retarde de hilo: 5000ms
 
 ### Escenario 1
 A continuación la configuración del escenario
