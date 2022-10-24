@@ -31,3 +31,12 @@
 - El token expiraba muy rápido
 - El ambiente aunque eran servicios desacoplados estaban en una misma maquina virtual por lo que compartian recursos
 - La capacidad del disco ya que la maquina virtual era muy pequeña
+
+## Pruebas
+
+- Colección de postman documentada https://www.getpostman.com/collections/bd3ff5ba76be9568882b
+- Variables de ambiente (Se encuentra configurado en la maquina virtual)
+<img src="https://lh3.googleusercontent.com/d/1RgF6bgEqhs7xYrWRHMFaAU3DFcdKX16Z">
+
+
+
