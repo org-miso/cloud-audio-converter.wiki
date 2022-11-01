@@ -10,3 +10,6 @@
 #### Análisis de capacidad
 * [Escenario y Pruebas de Estrés API REST y Batch](pruebas_estres)
 * [Escenario y Pruebas de Estrés API REST y Batch (Entrega 2)](pruebas_estres2)
+
+#### Videos Sustentación
+* [Video Entrega 2](https://drive.google.com/file/d/1tmbTHC6szn6zaQYiJR9ZuOBkEnfsUrzW/view?usp=share_link)
