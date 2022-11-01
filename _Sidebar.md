@@ -9,4 +9,4 @@
 
 #### Análisis de capacidad
 * [Escenario y Pruebas de Estrés API REST y Batch](pruebas_estres)
-* [Escenario y Pruebas de Estrés API REST y Batch (Entraga 2)](pruebas_estres2)
+* [Escenario y Pruebas de Estrés API REST y Batch (Entrega 2)](pruebas_estres2)
