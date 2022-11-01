@@ -5,6 +5,7 @@
 
 #### Arquitectura
 * [Arquitectura, conclusiones y consideraciones](Arquitectura)
+* [Arquitectura, conclusiones y consideraciones (Entrega 2)](Arquitectura2)
 
 #### Análisis de capacidad
 * [Escenario y Pruebas de Estrés API REST y Batch](pruebas_estres)
