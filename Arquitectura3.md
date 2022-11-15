@@ -1,9 +1,12 @@
 ## Arquitectura, conclusiones y consideraciones
 
+## Vista de Despliegue
+En esta iteración se agrego un balanceador de cargas que apunta a un grupo de instancias con reglas de escalamiento definidas, se incluyo el proceso de envio de correos y para la parte de manejo de archivos se uso google cloud con file bucket.
+<img src="https://lh3.googleusercontent.com/d/1IUK35xHFLD33rWhlL5QvX9F1A8FnASER">
+
 ## Vista de Contexto
 
 <img src="https://lh3.googleusercontent.com/d/1OAaz3rmEW88aeK0iQIuB9339cLIVR9UW">
-
 
 
 ## Vista de Información
@@ -15,11 +18,6 @@
 ## Vista Funcional
 
 <img src="https://lh3.googleusercontent.com/d/1JI4-MYedcBifG_WpQzlEu0e_zhxT6tIY">
-
-
-## Vista de Despliegue
-En esta iteración se agrego un balanceador de cargas que apunta a un grupo de instancias con reglas de escalamiento definidas, se incluyo el proceso de envio de correos y para la parte de manejo de archivos se uso google cloud con file bucket.
-<img src="https://lh3.googleusercontent.com/d/1IUK35xHFLD33rWhlL5QvX9F1A8FnASER">
 
 ## Conclusiones
 
