@@ -62,25 +62,21 @@ Los resultados muestran que con la capacidad actual el porcentaje de falla es de
 ### Escenario 2
 En este escenario se pone a prueba el servicio para convertir archivos, enviando solicitudes a través de 30 hilos con un periodo de subida de 50 segundos, con un tiempo de respuesta de solicitud de máximo 5000 ms. Se espera el mensaje de éxito para que la prueba sea exitosa.
 
-A continuación la configuración del escenario
+A continuación se puede descargar el archivo JMX con el segundo escenario:
 
-<img src="https://lh3.googleusercontent.com/d/15Pmh-U2Oycf7di8C1GtGU8T7_FEvgP_K"> 
-<img src="https://lh3.googleusercontent.com/d/15kV9ZZ8CK4hLYLOhB4OJHW6K5F8z3S9R"> 
-<img src="https://lh3.googleusercontent.com/d/18D7UA2NHFgijZHJ-KKI9fMh7lbNV_p7q"> 
-<img src="https://lh3.googleusercontent.com/d/1bJmLSrjDkryK2dXRtLyrcIwMFxo3A6VB">  <img src="https://lh3.googleusercontent.com/d/1ftF_XdNsn8RbE4M_DQLeTClm8xsw7kSF"> <img src="https://lh3.googleusercontent.com/d/1n_uumpLPONrEBjS59NOzknw7Nn2wgPok">   <img src="https://lh3.googleusercontent.com/d/1y_eQOYje3OFSdVdbMQ8Pk3EzPAxwDINY">
-<img src="https://lh3.googleusercontent.com/d/1sEBpCEPMo5sSMpsw8rTlczarqrVIkCqL">
-
-- [test.csv](https://drive.google.com/file/d/1UTM208QU9j0M6imLyZG83J5MRX3GejEu/view?usp=sharing)
-- [summary-report.csv](https://drive.google.com/file/d/1NlXKHJKL1uEyv9S1zZ4dkmay7MEFhJy7/view?usp=sharing)
-- [test_results.csv](https://drive.google.com/file/d/1J1vPASTsLzeUDnBP3gII197AAR4-97Pq/view?usp=sharing)
-- [jmeter-escenario-1-cloud.jmx](https://drive.google.com/file/d/14Df0XHLOwZW7UYrWapbSpj0z_JnU9c_D/view?usp=sharing)
+[Escenario 2](https://drive.google.com/file/d/14Df0XHLOwZW7UYrWapbSpj0z_JnU9c_D/view?usp=share_link)
 
 * #### Restricciones del escenario
 - El archivo enviado es de 5.7 MB
 - El login de autenticación, debido a que el token expiraba muy rápido
 
 * #### Resultados
-Se obtuvo el resultado esperado, teniendo en cuenta las limitaciones de espacio de almacenamiento y memoria, se enviaron 1000 muestras de las cuales se crearon 865 registros con un error del 20.5%.
+No se obtuvo el resultado esperado, debido a que los tiempos de respuesta del servicio se incrementaban a medida que aumentaba el volumen de solicitudes, el servicio en todo caso respondió de manera exitosa pero no el los tiempos esperados.
 
-<img src="https://lh3.googleusercontent.com/d/1ebcMuBx4nsLyiP21FuPhkGZmnh0y-9OI">
-<img src="https://lh3.googleusercontent.com/d/1qebOEjettwoNlCSiVlobGYkJEsiu8ZpD">
+<img width="434" alt="image" src="https://user-images.githubusercontent.com/3527273/201825569-5303f93f-6d26-4bd4-b6b9-2943e4409ac2.png">
+<img width="437" alt="image" src="https://user-images.githubusercontent.com/3527273/201825656-79ecbd80-5cc5-44d4-972e-3a6316c57b08.png">
+<img width="874" alt="image" src="https://user-images.githubusercontent.com/3527273/201825699-942e2c9c-f8f8-4e69-b7a1-c7b66f1d14b7.png">
+<img width="866" alt="image" src="https://user-images.githubusercontent.com/3527273/201825762-f89e98ca-752c-46c5-82e2-e063848ec7fe.png">
+
+
+
