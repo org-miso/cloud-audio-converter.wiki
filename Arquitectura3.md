@@ -29,13 +29,12 @@
 ## Limitaciones
 
 - El token expiraba muy rápido
-- El ambiente aunque eran servicios desacoplados estaban en una misma maquina virtual por lo que compartian recursos
-- La capacidad del disco ya que la maquina virtual era muy pequeña
+- El consumo de recursos comienza a incrementarse lo cual implica un aumento de los costos en GCP
+- La plataforma de mensajería depende de la capacidad de la maquina virtual
 
 ## Pruebas
 
 - Colección de postman documentada https://www.getpostman.com/collections/bd3ff5ba76be9568882b
-- Variables de ambiente (Se encuentra configurado en la maquina virtual)
 <img src="https://lh3.googleusercontent.com/d/1RgF6bgEqhs7xYrWRHMFaAU3DFcdKX16Z">
 
 
