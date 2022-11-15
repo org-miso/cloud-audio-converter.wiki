@@ -14,12 +14,12 @@
 
 ## Vista Funcional
 
-<img src="https://lh3.googleusercontent.com/d/1f4Po-K9NCEs_9ACgUe-VxROLmJDZUWFp">
+<img src="https://lh3.googleusercontent.com/d/1JI4-MYedcBifG_WpQzlEu0e_zhxT6tIY">
 
 
 ## Vista de Despliegue
 
-<img src="https://lh3.googleusercontent.com/d/1BvnbBT9k9HKN_-1i7q_EiK5n6kcO7Ea3">
+<img src="https://drive.google.com/file/d/1IUK35xHFLD33rWhlL5QvX9F1A8FnASER/view?usp=share_link">
 
 ## Conclusiones
 
