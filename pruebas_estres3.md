@@ -1,11 +1,13 @@
 ## Escenario y Pruebas de Estrés API REST y Batch
 
 ### 1.  ¿Cuál es su entorno de prueba?
-La aplicación se esta ejecutando en tres Maquinas virtuales (Api, Worker y File server) en GCP con las siguientes características:
+La aplicación se esta ejecutando en GCP utilizando dos Maquinas virtuales (Api y Worker) con las siguientes características:
 * Sistema Operativo: Ubuntu 18.04.6
 * Ram: 614 MiB
 * Almacenamiento: 10 GB
 * CPU: 1 vCPU
+
+Para el manejo de archivos se esta usando una instancia de File Bucket utilizando el servicio de cloud storage de GCP.
 
 ### 2.  ¿Cuáles son los criterios de aceptación?
 - #### Objetivos
@@ -17,7 +19,6 @@ La aplicación se esta ejecutando en tres Maquinas virtuales (Api, Worker y File
 - #### Criterios
 > - Tiempo de respuesta máximo de 1.500 ms
 > - Cantidad de hilos concurrentes de usuarios
-> - Memoria 4GB para un conjunto de componentes sin concurrencia soportar entre 500 y 1000 muestras
 
 ### 3.  ¿Cuáles son los escenarios de prueba?
 
@@ -37,25 +38,23 @@ La aplicación se esta ejecutando en tres Maquinas virtuales (Api, Worker y File
 En este escenario se prueba el servicio api/task, que nos devuelve la lista de tareas que existen actualmente, con la finalidad de validar la máxima cantidad de peticiones HTTP por minuto que soporta el API. Para esta prueba se esta utilizando JMeter, el cual fue instalado en una nueva maquina virtual dentro del mismo segmento de red de la aplicación para evitar introducir latencia en la prueba. El tiempo de respuesta promedio de la
 página debe ser de máximo 1.500 ms para ser considerada exitosa.
 
-A continuación la configuración del escenario
-<img src="https://lh3.googleusercontent.com/d/16LTuYkIMWjge5ywaYM5Uyk7s__bzfJBm"> 
-<img src="https://lh3.googleusercontent.com/d/18DLkJX06HCiwhCbr-BY0gL6jLZHsom_L"> 
-<img src="https://lh3.googleusercontent.com/d/1byN2I7Lp2Y9sv0DEYz6TTYLl58-rY8bk"> 
-<img src="https://lh3.googleusercontent.com/d/1s8LwUqDCSDHLK9TpK8x5Z8VNT0ZCuES2">
-
-- [test.csv](https://drive.google.com/file/d/1vqej7UHkuM2-Ktt9NBx7CuSEyjMOGWfZ/view?usp=sharing)
-- [summary-report.csv](https://drive.google.com/file/d/16_m9vFEQEaxB06nXoAIgR6j6oOyK8T_D/view?usp=sharing)
-- [test_results.csv](https://drive.google.com/file/d/1UwduKY2kO-ORPnnOd5YvysSuBikFrA0N/view?usp=sharing)
-- [jmeter-escenario-1-cloud.jmx](https://drive.google.com/file/d/1416h4YnSYW0i2ojggJUoeIc0WMk-b1LP/view?usp=sharing)
+A continuación se puede descargar el archivo JMX con el primer escenario:
+[Escenario 1](https://drive.google.com/file/d/1416h4YnSYW0i2ojggJUoeIc0WMk-b1LP/view?usp=share_link)
 
 * #### Restricciones del escenario
 - Tiempo de respuesta promedio 1.500 ms
 - 1% o menos de errores
 
 #### Resultados
-<img src="https://lh3.googleusercontent.com/d/1UdN17bC3narCxRh0rpQ_ydyO0g6NiLLW"> 
-<img src="https://lh3.googleusercontent.com/d/1ugr8FpatOhmX5EvO5upUYHe6KjHITcw6"> 
-<img src="https://lh3.googleusercontent.com/d/1xCgxNb8JGwZQ2iJIBWQ3IYzCv19nOrI2">
+<img width="860" alt="image" src="https://user-images.githubusercontent.com/3527273/201819795-45fa6209-3e38-4041-9c76-3bd94ea00b0f.png">
+<img width="551" alt="image" src="https://user-images.githubusercontent.com/3527273/201819864-a9e40246-47ca-4e57-8e0e-34d663e091b5.png">
+<img width="898" alt="image" src="https://user-images.githubusercontent.com/3527273/201819916-f8530977-af00-4d97-8263-aa39945b79f0.png">
+<img width="875" alt="image" src="https://user-images.githubusercontent.com/3527273/201820075-9f4c7408-2b4d-4a74-92e4-6d48c1b10db9.png">
+<img width="914" alt="image" src="https://user-images.githubusercontent.com/3527273/201820199-be6bb57e-f71f-4062-bad9-0b1f715c2b9e.png">
+<img width="902" alt="image" src="https://user-images.githubusercontent.com/3527273/201820249-19dc858c-caa1-475a-bd40-b21101bb923e.png">
+<img width="902" alt="image" src="https://user-images.githubusercontent.com/3527273/201820351-45b129e0-8567-4ccb-92da-c62d241552e2.png">
+
+
 
 ### Escenario 2
 En este escenario se pone a prueba el servicio para convertir archivos, enviando solicitudes a través de 30 hilos con un periodo de subida de 50 segundos, con un tiempo de respuesta de solicitud de máximo 5000 ms. Se espera el mensaje de éxito para que la prueba sea exitosa.
