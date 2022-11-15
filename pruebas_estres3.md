@@ -47,6 +47,8 @@ A continuación se puede descargar el archivo JMX con el primer escenario:
 - 1% o menos de errores
 
 #### Resultados
+Los resultados muestran que con la capacidad actual el porcentaje de falla es del 8.33% lo cual mejoro significativamente con respecto a la anterior iteración.
+
 <img width="860" alt="image" src="https://user-images.githubusercontent.com/3527273/201819795-45fa6209-3e38-4041-9c76-3bd94ea00b0f.png">
 <img width="551" alt="image" src="https://user-images.githubusercontent.com/3527273/201819864-a9e40246-47ca-4e57-8e0e-34d663e091b5.png">
 <img width="898" alt="image" src="https://user-images.githubusercontent.com/3527273/201819916-f8530977-af00-4d97-8263-aa39945b79f0.png">
