@@ -19,7 +19,7 @@
 
 ## Vista de Despliegue
 
-<img src="https://drive.google.com/file/d/1IUK35xHFLD33rWhlL5QvX9F1A8FnASER/view?usp=share_link">
+<img src="https://lh3.googleusercontent.com/d/1IUK35xHFLD33rWhlL5QvX9F1A8FnASER">
 
 ## Conclusiones
 
