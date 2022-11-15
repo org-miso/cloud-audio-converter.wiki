@@ -18,13 +18,13 @@
 
 
 ## Vista de Despliegue
-
+En esta iteración se agrego un balanceador de cargas que apunta a un grupo de instancias con reglas de escalamiento definidas, se incluyo el proceso de envio de correos y para la parte de manejo de archivos se uso google cloud con file bucket.
 <img src="https://lh3.googleusercontent.com/d/1IUK35xHFLD33rWhlL5QvX9F1A8FnASER">
 
 ## Conclusiones
 
-- La capacidad en disco es critica para la correcta respuesta, el servidor que tiene la VM que se creo apenas se tenia un espacio de 10GB por lo cual habia un limite para la cantidad de archivos, se debe encontrar una mejor forma de mejorar este punto, debido a que se llenaría rápido, una forma de escalar es pensar en un volumen externo al servidor donde se guarden estos archivos de manera escalable
-- La cola permitia recibir las solicitudes en los tiempos idoneos, sin embargo hubo un porcentaje de error porque los tiempos superaban la expectativa, cuando se tenia una cantidad de solicitudes considerables, sin embargo la cola recibia y respondio todas las solitudes correctamente solo que le tomo más tiempo en algunas.
+- Para el escenario 1 se puede notar una mejora considerable tanto en los tiempo de respuesta como en la capacidad del servicio, ya que con respecto a la iteración anterior, se puede ver una mejora significativa al tener un porcentaje de éxito de mas del 90%.
+- La cola permitía recibir las solicitudes en los tiempos idóneos para el escenario 2, sin embargo el tiempo de respuesta se fue incrementando a medida que el volumen de solicitudes aumento lo cual causo que un gran numero de casos no cumplieran con la restricción de tiempo asignada a dicha prueba, aclarando que la respuesta del servicio fue exitosa pero no dentro de los tiempos esperados.
 
 ## Limitaciones
 
