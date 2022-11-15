@@ -80,5 +80,7 @@ No se obtuvo el resultado esperado, debido a que los tiempos de respuesta del se
 <img width="881" alt="image" src="https://user-images.githubusercontent.com/3527273/201826148-3678d0ca-4fbc-42a0-91ce-5c624b4dc624.png">
 <img width="887" alt="image" src="https://user-images.githubusercontent.com/3527273/201826241-e02da0f3-dc2d-4a86-8c36-29b57703f9a7.png">
 <img width="883" alt="image" src="https://user-images.githubusercontent.com/3527273/201826302-d967fdef-e860-433b-8b2f-dff3d0ee4ed6.png">
+<img width="884" alt="image" src="https://user-images.githubusercontent.com/3527273/201826535-269c88af-0ebe-45fd-88f5-b4b3344a0ade.png">
+
 
 
