@@ -1,7 +1,7 @@
 ## Arquitectura, conclusiones y consideraciones
 
 ## Vista de Despliegue
-En esta iteración se agrego un balanceador de cargas que apunta a un grupo de instancias con reglas de escalamiento definidas, se incluyo el proceso de envio de correos y para la parte de manejo de archivos se uso google cloud con file bucket.
+Para esta iteración se cambio la cola de mensajes que funcionaba con redis y celery al servicio de Publicador/Subscriptor de GCP. Además se incluye un balanceador de carga para el componente Worker y se añade un servicio de backend al balanceador de carga del Webserver el cual ahora apunta a dos grupos de instancias autoescalables, uno en america y el otro en europa.
 <img src="https://lh3.googleusercontent.com/d/1MTi-p5e0eP_vTB4itA2aSJHXH6iYzjmb">
 
 ## Vista Funcional
@@ -16,6 +16,53 @@ En esta iteración se agrego un balanceador de cargas que apunta a un grupo de i
 ## Vista de Información
 
 <img src="https://lh3.googleusercontent.com/d/11L4g8OwfYVZyqT84MOFNm6f0ynAXVChc">
+
+## Politicas de autoscaling
+
+### Grupo de instancias de Webserver de la zona us-central-1a (Norte America)
+* **Modo de ajuste de escala automático:** Agrega y quita instancias del grupo
+* **Número mínimo de instancias:** 1
+* **Número máximo de instancias:** 3
+* **Tipo de métrica:** Uso de balanceo de cargas HTTP
+* **Uso de balanceo de cargas HTTP objeto:** 50%
+
+### Grupo de instancias de Webserver de la zona europe-central2-a (Europa central)
+* **Modo de ajuste de escala automático:** Agrega y quita instancias del grupo
+* **Número mínimo de instancias:** 1
+* **Número máximo de instancias:** 3
+* **Tipo de métrica:** Uso de balanceo de cargas HTTP
+* **Uso de balanceo de cargas HTTP objeto:** 50%
+
+### Grupo de instancias de Worker de la zona us-central-1a  (Norte America)
+* **Modo de ajuste de escala automático:** Agrega y quita instancias del grupo
+* **Número mínimo de instancias:** 1
+* **Número máximo de instancias:** 3
+* **Tipo de métrica:** Uso de balanceo de cargas HTTP
+* **Uso de balanceo de cargas HTTP objeto:** 50%
+
+## Politicas de balanceo de cargas
+
+### Webserver Zona us-central-1a 
+* **Números de puerto:** 80
+* **Modo de balanceo:** Tasa
+* **Máximo de RPS:** 10
+* **Alcance:** Por instancia
+* **Capcidad:** 80%
+
+### Webserver Zona europe-central2-a 
+* **Números de puerto:** 80
+* **Modo de balanceo:** Tasa
+* **Máximo de RPS:** 10
+* **Alcance:** Por instancia
+* **Capcidad:** 80%
+
+### Worker Zona us-central-1a 
+* **Números de puerto:** 80
+* **Modo de balanceo:** Tasa
+* **Máximo de RPS:** 10
+* **Alcance:** Por instancia
+* **Capcidad:** 80%
+
 
 
 ## Conclusiones
