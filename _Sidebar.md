@@ -6,7 +6,7 @@
 #### Arquitectura
 * [Arquitectura, conclusiones y consideraciones (Entrega 2)](Arquitectura2)
 * [Arquitectura, conclusiones y consideraciones (Entrega 3)](Arquitectura3)
-* [Arquitectura, conclusiones y consideraciones (Entrega 3)](Arquitectura4)
+* [Arquitectura, conclusiones y consideraciones (Entrega 4)](Arquitectura4)
 
 
 #### Análisis de capacidad
