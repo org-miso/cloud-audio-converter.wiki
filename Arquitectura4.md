@@ -5,7 +5,7 @@ En esta iteración se agrego un balanceador de cargas que apunta a un grupo de i
 <img src="https://lh3.googleusercontent.com/d/1MTi-p5e0eP_vTB4itA2aSJHXH6iYzjmb">
 
 ## Vista Funcional
-<img src="https://lh3.googleusercontent.com/d/1h_onsf4RZ2_T4vzQ4C8X7XOu5515l0m6/">
+<img src="https://lh3.googleusercontent.com/d/1h_onsf4RZ2_T4vzQ4C8X7XOu5515l0m6">
 
 
 ## Vista de Contexto
