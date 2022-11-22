@@ -2,7 +2,8 @@
 
 ## Vista de Despliegue
 Para esta iteración se cambio la cola de mensajes que funcionaba con redis y celery al servicio de Publicador/Subscriptor de GCP. Además se incluye un balanceador de carga para el componente Worker y se añade un servicio de backend al balanceador de carga del Webserver el cual ahora apunta a dos grupos de instancias autoescalables, uno en america y el otro en europa.
-<img src="https://lh3.googleusercontent.com/d/1MTi-p5e0eP_vTB4itA2aSJHXH6iYzjmb">
+<img src="https://user-images.githubusercontent.com/3527273/203191327-2d8f35da-dfc4-4a94-a499-6b8de028f6ae.png">
+
 
 ## Vista Funcional
 <img src="https://lh3.googleusercontent.com/d/1h_onsf4RZ2_T4vzQ4C8X7XOu5515l0m6">
