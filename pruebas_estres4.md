@@ -71,12 +71,13 @@ A continuación se puede descargar el archivo JMX con el segundo escenario:
 - El login de autenticación, debido a que el token expiraba muy rápido
 
 * #### Resultados
-No se obtuvo el resultado esperado, debido a que los tiempos de respuesta del servicio se incrementaban a medida que aumentaba el volumen de solicitudes, el servicio en todo caso respondió de manera exitosa pero no el los tiempos esperados.
+A pesar de algunos ajustes en el servicio, no se obtuvo el resultado esperado, si bien esta vez se logro pasar del 5.26% de éxito al 70.18% aun se puede mejorar el servicio para mejorar los tiempos de respuesta, el servicio en todo caso respondió de manera exitosa pero no el los tiempos esperados.
 
 <img width="885" alt="image" src="https://user-images.githubusercontent.com/3527273/203183472-7b5f2ad2-95e2-4374-818d-5b7fb8fae7cf.png">
 <img width="878" alt="image" src="https://user-images.githubusercontent.com/3527273/203183566-258f8ee6-5784-4a30-843c-af71e90d1587.png">
-
-
-
-
+<img width="859" alt="image" src="https://user-images.githubusercontent.com/3527273/203183645-dc9d343f-df60-465f-81af-5af0d4a50775.png">
+<img width="879" alt="image" src="https://user-images.githubusercontent.com/3527273/203183707-f907e887-6a8c-462d-be90-d1881cae175f.png">
+<img width="880" alt="image" src="https://user-images.githubusercontent.com/3527273/203183759-966b3bc8-7700-4d4d-baca-35ecb87afacb.png">
+<img width="884" alt="image" src="https://user-images.githubusercontent.com/3527273/203183820-b448acfc-663a-4fe3-bc55-8f4f30aa5c3d.png">
+<img width="879" alt="image" src="https://user-images.githubusercontent.com/3527273/203183894-c955a2e6-e45d-43ea-8544-dbe6c84c3028.png">
 
