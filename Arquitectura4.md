@@ -37,8 +37,8 @@ Para esta iteración se cambio la cola de mensajes que funcionaba con redis y ce
 * **Modo de ajuste de escala automático:** Agrega y quita instancias del grupo
 * **Número mínimo de instancias:** 1
 * **Número máximo de instancias:** 3
-* **Tipo de métrica:** Uso de balanceo de cargas HTTP
-* **Uso de balanceo de cargas HTTP objeto:** 50%
+* **Tipo de métrica:** Fila de Cloud Pub/Sub
+* **Cantidad de mensajes para asignar a cada VM:** 3
 
 ## Politicas de balanceo de cargas
 
