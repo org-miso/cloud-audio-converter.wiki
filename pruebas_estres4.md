@@ -49,13 +49,14 @@ A continuación se puede descargar el archivo JMX con el primer escenario:
 #### Resultados
 Los resultados muestran que con la capacidad actual el porcentaje de falla es del 8.33% lo cual mejoro significativamente con respecto a la anterior iteración.
 
-<img width="860" alt="image" src="https://user-images.githubusercontent.com/3527273/201819795-45fa6209-3e38-4041-9c76-3bd94ea00b0f.png">
-<img width="551" alt="image" src="https://user-images.githubusercontent.com/3527273/201819864-a9e40246-47ca-4e57-8e0e-34d663e091b5.png">
-<img width="898" alt="image" src="https://user-images.githubusercontent.com/3527273/201819916-f8530977-af00-4d97-8263-aa39945b79f0.png">
-<img width="875" alt="image" src="https://user-images.githubusercontent.com/3527273/201820075-9f4c7408-2b4d-4a74-92e4-6d48c1b10db9.png">
-<img width="914" alt="image" src="https://user-images.githubusercontent.com/3527273/201820199-be6bb57e-f71f-4062-bad9-0b1f715c2b9e.png">
-<img width="902" alt="image" src="https://user-images.githubusercontent.com/3527273/201820249-19dc858c-caa1-475a-bd40-b21101bb923e.png">
-<img width="902" alt="image" src="https://user-images.githubusercontent.com/3527273/201820351-45b129e0-8567-4ccb-92da-c62d241552e2.png">
+<img width="881" alt="image" src="https://user-images.githubusercontent.com/3527273/203186984-ab3488dd-974c-4dc1-a1c5-bd566897694e.png">
+<img width="881" alt="image" src="https://user-images.githubusercontent.com/3527273/203187020-0ae97471-0d45-43ab-a1b9-5424cd4f2c52.png">
+<img width="860" alt="image" src="https://user-images.githubusercontent.com/3527273/203187060-f359f7ea-1670-4fa7-82f8-a04134604e1f.png">
+<img width="884" alt="image" src="https://user-images.githubusercontent.com/3527273/203187107-c59e31f7-c691-4774-9fbc-65231604ac36.png">
+<img width="878" alt="image" src="https://user-images.githubusercontent.com/3527273/203187158-27367d9e-740c-49ca-9b9b-70b754e8c4c9.png">
+<img width="881" alt="image" src="https://user-images.githubusercontent.com/3527273/203187261-3fe6aa44-a2e6-40a6-89ea-e3c12ba629fb.png">
+<img width="880" alt="image" src="https://user-images.githubusercontent.com/3527273/203187322-d7d4ae18-e4bd-45b4-a81f-42533d030c3c.png">
+
 
 
 
