@@ -1,11 +1,9 @@
 ## Escenario y Pruebas de Estrés API REST y Batch
 
 ### 1.  ¿Cuál es su entorno de prueba?
-La aplicación se esta ejecutando en GCP utilizando dos Maquinas virtuales (Api y Worker) con las siguientes características:
-* Sistema Operativo: Ubuntu 18.04.6
-* Ram: 614 MiB
-* Almacenamiento: 10 GB
-* CPU: 1 vCPU
+La aplicación se esta ejecutando en GCP App Engine Flexible con con las siguientes características:
+* Auto Scaling (% de utilizacion de cpu 0.5)
+* Minimo de Instancias 2, Maximo 5
 
 Para el manejo de archivos se esta usando una instancia de File Bucket utilizando el servicio de cloud storage de GCP.
 
@@ -35,20 +33,25 @@ Para el manejo de archivos se esta usando una instancia de File Bucket utilizand
 - Retarde de hilo: 5000ms
 
 ### Escenario 1
-En este escenario se prueba el servicio api/task, que nos devuelve la lista de tareas que existen actualmente, con la finalidad de validar la máxima cantidad de peticiones HTTP por minuto que soporta el API. Para esta prueba se esta utilizando JMeter, el cual fue instalado en una nueva maquina virtual dentro del mismo segmento de red de la aplicación para evitar introducir latencia en la prueba. El tiempo de respuesta promedio de la
+En este escenario se prueba el servicio api/task, que nos devuelve la lista de tareas que existen actualmente, con la finalidad de validar la máxima cantidad de peticiones HTTP por minuto que soporta el API. Para esta prueba se esta utilizando JMeter. El tiempo de respuesta promedio de la
 página debe ser de máximo 1.500 ms para ser considerada exitosa.
 
 A continuación se puede descargar el archivo JMX con el primer escenario:
 
-[Escenario 1](https://drive.google.com/file/d/1416h4YnSYW0i2ojggJUoeIc0WMk-b1LP/view?usp=share_link)
+[Escenario 1](https://drive.google.com/file/d/1ALIUcTReHzXoCBNs4lxW88Z080SzS8n8/view?usp=share_link)
 
 * #### Restricciones del escenario
 - Tiempo de respuesta promedio 1.500 ms
 - 1% o menos de errores
 
 #### Resultados
-Los resultados muestran que con la capacidad actual el porcentaje de falla paso del 8.33% al 6.08% lo cual es una mejora con respecto a la anterior iteración.
+Los resultados muestran que con la capacidad actual el porcentaje de falla es del 93.33% con un porcentaje de éxito del 6.67%, esto se debe a que la aplicación no esta respondiendo en los tiempos esperados, a pesar de ser solicitudes exitosas.
 
+<img width="884" alt="image" src="https://user-images.githubusercontent.com/3527273/204696706-362979a2-d094-4ee5-9e2c-e7ebfcc994bf.png">
+<img width="881" alt="image" src="https://user-images.githubusercontent.com/3527273/204696757-abdd03ba-abcd-4ac9-8d85-58991c882611.png">
+<img width="855" alt="image" src="https://user-images.githubusercontent.com/3527273/204696797-2dcbbf1c-c3b3-48c9-a2b5-e2278a77ad21.png">
+<img width="881" alt="image" src="https://user-images.githubusercontent.com/3527273/204696915-99822637-9658-4a55-9efd-08e32b243ad3.png">
+<img width="884" alt="image" src="https://user-images.githubusercontent.com/3527273/204696998-30f20303-841d-4116-80e0-438f40e440eb.png">
 
 
 
