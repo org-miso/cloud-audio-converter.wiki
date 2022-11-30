@@ -21,8 +21,8 @@ Para esta iteración se migro a App Engine los componentes de API y WORKER. Los 
 
 ## Conclusiones
 
-- Para el escenario 1 se puede notar una mejora considerable tanto en los tiempo de respuesta como en la capacidad del servicio, ya que con respecto a la iteración anterior, se puede ver una mejora significativa al tener un porcentaje de éxito de mas del 90%.
-- La cola permitía recibir las solicitudes en los tiempos idóneos para el escenario 2, sin embargo el tiempo de respuesta se fue incrementando a medida que el volumen de solicitudes aumento lo cual causo que un gran numero de casos no cumplieran con la restricción de tiempo asignada a dicha prueba, aclarando que la respuesta del servicio fue exitosa pero no dentro de los tiempos esperados.
+- Para el escenario 1 se puede notar que no se cumplen los tiempos esperados de respuesta, solo el 6.67% de las peticiones fue exitoso dentro de los parámetros de las pruebas, probablemente a configuraciones y características en app engine.
+- El porcentaje de exito en el segundo escenario fue del 52.63%, la cola permitía recibir las solicitudes en los tiempos idóneos, sin embargo el tiempo de respuesta se fue incrementando a medida que el volumen de solicitudes aumento lo cual causo que un gran numero de casos no cumplieran con la restricción de tiempo asignada a dicha prueba, aclarando que la respuesta del servicio fue exitosa pero no dentro de los tiempos esperados.
 
 ## Limitaciones
 
