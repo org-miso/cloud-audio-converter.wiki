@@ -53,8 +53,7 @@ Los resultados muestran que con la capacidad actual el porcentaje de falla es de
 <img width="881" alt="image" src="https://user-images.githubusercontent.com/3527273/204696915-99822637-9658-4a55-9efd-08e32b243ad3.png">
 <img width="884" alt="image" src="https://user-images.githubusercontent.com/3527273/204696998-30f20303-841d-4116-80e0-438f40e440eb.png">
 <img width="881" alt="image" src="https://user-images.githubusercontent.com/3527273/204697414-fd9c3aab-e14c-4371-9957-e4c7d2a9ce72.png">
-
-
+<img width="881" alt="image" src="https://user-images.githubusercontent.com/3527273/204697638-a803db8a-0549-449f-9132-84d66aad917f.png">
 
 
 ### Escenario 2
