@@ -61,14 +61,20 @@ En este escenario se pone a prueba el servicio para convertir archivos, enviando
 
 A continuación se puede descargar el archivo JMX con el segundo escenario:
 
-[Escenario 2](https://drive.google.com/file/d/14Df0XHLOwZW7UYrWapbSpj0z_JnU9c_D/view?usp=share_link)
+[Escenario 2](https://drive.google.com/file/d/1mVfzpuWOIgH2bq62BRlM030fTYtH_BQf/view?usp=share_link)
 
 * #### Restricciones del escenario
 - El archivo enviado es de 5.7 MB
 - El login de autenticación, debido a que el token expiraba muy rápido
 
 * #### Resultados
-A pesar de algunos ajustes en el servicio, no se obtuvo el resultado esperado, si bien esta vez se logro pasar del 5.26% de éxito al 70.18% aun se puede mejorar el servicio para mejorar los tiempos de respuesta, el servicio en todo caso respondió de manera exitosa pero no el los tiempos esperados.
+No se obtuvo el resultado esperado, esta vez se logro un 52.63% de éxito y un 47.37% de fallos, aun se puede mejorar los tiempos de respuesta, el servicio en todo caso respondió de manera exitosa pero no el los tiempos esperados.
 
+<img width="879" alt="image" src="https://user-images.githubusercontent.com/3527273/204698957-9327328b-410b-48f8-a657-690d599f1137.png">
+<img width="882" alt="image" src="https://user-images.githubusercontent.com/3527273/204699011-1eb6cf99-ff7d-4eb5-aee8-0cffdc09185c.png">
+<img width="858" alt="image" src="https://user-images.githubusercontent.com/3527273/204699076-f1bd64c3-c2d0-4ddc-83e6-b52d3b3320e7.png">
+<img width="877" alt="image" src="https://user-images.githubusercontent.com/3527273/204699143-3e8745aa-5a20-4848-aa46-44cd2243047c.png">
+<img width="880" alt="image" src="https://user-images.githubusercontent.com/3527273/204699182-7b373be4-0050-461a-958b-2470e147c484.png">
+<img width="882" alt="image" src="https://user-images.githubusercontent.com/3527273/204699256-58db3f0e-7fe5-423b-8f91-30d9de5235ec.png">
 
 
